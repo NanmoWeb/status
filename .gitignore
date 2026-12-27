@@ -1,0 +1,8 @@
+# 构建产物与运行时数据
+/status-server
+/data/
+/config.json
+
+# 截图与临时文件
+*.png
+*.log

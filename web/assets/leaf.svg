@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="银杏叶">
+  <path fill="#d9ad57" d="M32 46C17 44 7 32 8 18c0-3 2-5 5-5 8 1 15 6 19 14 4-8 11-13 19-14 3 0 5 2 5 5 1 14-9 26-24 28z"/>
+  <path fill="#b08428" d="M32 46c0 6-1 11-3 16h4c1-5 2-10 2-16z"/>
+  <path fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity=".55" d="M32 45c-6-8-9-16-11-27M32 45c6-8 9-16 11-27"/>
+</svg>

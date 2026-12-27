@@ -1,0 +1,40 @@
+{
+  "listen": "127.0.0.1:8092",
+  "data_dir": "data",
+  "web_dir": "web",
+  "title": "南苑银杏 服务状态",
+  "interval_seconds": 60,
+  "timeout_seconds": 8,
+  "retention_days": 90,
+  "slow_ms": 1500,
+  "targets": [
+    {
+      "id": "home",
+      "name": "主站",
+      "desc": "nymf.top 及其子域入口",
+      "url": "https://nymf.top/",
+      "expect": 200
+    },
+    {
+      "id": "id-home",
+      "name": "身份站",
+      "desc": "南模学生 ID 登录入口",
+      "url": "https://user.nymf.top/",
+      "expect": 200
+    },
+    {
+      "id": "id-api",
+      "name": "身份服务接口",
+      "desc": "插件清单与接口状态",
+      "url": "https://user.nymf.top/api/plugins",
+      "expect": 200
+    },
+    {
+      "id": "blog",
+      "name": "博客",
+      "desc": "Halo 站点",
+      "url": "https://blog.nymf.top/",
+      "expect": 200
+    }
+  ]
+}

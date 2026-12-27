@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>南苑银杏 · 服务状态</title>
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="南苑银杏各服务的运行状态与近 90 天可用率">
+  <link rel="icon" type="image/svg+xml" href="/assets/leaf.svg">
+  <script src="/assets/theme.js"></script>
+  <link rel="stylesheet" href="/assets/status.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="https://nymf.top/">
+      <img class="logo" src="/assets/leaf.svg" width="22" height="22" alt="">
+      <span>南苑银杏</span><span class="brand-sub">服务状态</span>
+    </a>
+    <nav class="topnav" aria-label="站点导航">
+      <a href="https://nymf.top/">主站</a>
+      <a href="https://user.nymf.top/">身份站</a>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="切换深浅色" title="切换深浅色"></button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <h1>服务状态</h1>
+      <p id="head-sub" class="sub">正在读取探测数据…</p>
+    </section>
+
+    <section id="overall" class="overall" data-state="unknown" aria-live="polite"></section>
+
+    <section class="section" aria-labelledby="services-title">
+      <div class="section-head">
+        <h2 id="services-title">各项服务</h2>
+        <div class="legend" aria-hidden="true">
+          <span><i class="sw up"></i>正常</span>
+          <span><i class="sw partial"></i>有波动</span>
+          <span><i class="sw down"></i>异常</span>
+          <span><i class="sw none"></i>无数据</span>
+        </div>
+      </div>
+      <div id="targets" class="targets"></div>
+    </section>
+
+    <section class="section" aria-labelledby="events-title">
+      <div class="section-head">
+        <h2 id="events-title">近期状态变化</h2>
+        <span class="section-note">仅记录探测到的状态翻转</span>
+      </div>
+      <ul id="events" class="events"></ul>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">此页面需要启用 JavaScript 才能读取实时状态。</p></noscript>
+  <script src="/assets/status.js"></script>
+</body>
+</html>
